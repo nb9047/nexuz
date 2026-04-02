@@ -1,0 +1,12 @@
+{
+  "qwert": {
+    "password": "$2a$10$.BqaZ/h21II80Vp8qwr0revpgmNy1Qt6rNpezOK7phw.ZNTrsGk.m",
+    "created": 1774004238297,
+    "isAdmin": false
+  },
+  "qazx": {
+    "password": "$2a$10$AAhuyKI1IGTKuwaOfzg41e8VSYwHP8BMHbGPV2g2KN8Ua5srtSlv6",
+    "created": 1774004286928,
+    "isAdmin": false
+  }
+}

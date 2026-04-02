@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1b37604c-fd14-4f0f-bfb5-9383256268fd",
+    "sender": "qwert",
+    "ts": 1774004345695,
+    "type": "video",
+    "content": "",
+    "fileUrl": "/uploads/95caa40d-1cf8-41e2-a361-8b7ef37f4aa8.mp4",
+    "fileName": "video_2026-03-10_15-17-35.mp4",
+    "fileSize": 1027774,
+    "mimeType": "video/mp4"
+  },
+  {
+    "id": "efd5602b-9292-4e94-9c65-8b0f9811282c",
+    "sender": "qazx",
+    "ts": 1774004582008,
+    "type": "text",
+    "content": "asdf",
+    "fileUrl": null,
+    "fileName": null,
+    "fileSize": null,
+    "mimeType": null
+  },
+  {
+    "id": "20525e3b-54a4-4bd8-8b24-edbbf13fcecf",
+    "sender": "qazx",
+    "ts": 1774020588026,
+    "type": "text",
+    "content": "nma gap",
+    "fileUrl": null,
+    "fileName": null,
+    "fileSize": null,
+    "mimeType": null
+  },
+  {
+    "id": "f844e1b5-9c08-482d-b8ad-273512e9e8f5",
+    "sender": "qazx",
+    "ts": 1774020591955,
+    "type": "text",
+    "content": "hahaahaha",
+    "fileUrl": null,
+    "fileName": null,
+    "fileSize": null,
+    "mimeType": null
+  },
+  {
+    "id": "4a3ff567-81cf-4925-b0ed-8d57b8147715",
+    "sender": "qwert",
+    "ts": 1774023233963,
+    "type": "text",
+    "content": "ты чо",
+    "fileUrl": null,
+    "fileName": null,
+    "fileSize": null,
+    "mimeType": null
+  }
+]
